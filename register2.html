@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>
+        .error{
+            color: red;
+        }
+    </style>
+
+    <script src="/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+    <h1 class="text-center my-5">Register form</h1>
+<div class="container">
+
+    <form id="myform">
+        <div class="mb-3">
+          <label class="">Name</label>
+          <input type="text" class="form-control" name="name" placeholder="Please Enter Your Name">
+        </div>
+        <div class="mb-3">
+            <label class="">Email</label>
+            <input type="email" class="form-control" name="email" id="" placeholder="Please enter Your Email">
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+          </div>
+          <div class="mb-3">
+            <label class="">Phone</label>
+            <input type="text" class="form-control" name="phone" id="" placeholder="Please Enter Your No.">
+          </div>
+          <div class="mb-3">
+            <label class="">Password</label>
+            <input type="password" class="form-control" name="pass" id="" placeholder="Please Enter Your Password">
+          </div>
+         
+       
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="exampleCheck1">
+          <label class="form-check-label" for="exampleCheck1">Check me out</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+
+      
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+      <script src="/jquery-3.7.1.min.js"></script>
+
+      <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.js"></script>
+
+      <script>
+        
+        $(document).ready(function(){
+
+            $("#myform").validate({
+              
+                rules: {
+                    name: {
+                        required : true,
+                        minlength: 3,
+                    },
+                    email: {
+                        required: true,
+                        email: true,
+                    },
+                    phone: {
+                        required:true,
+                        minlength: 11,
+                    },
+                    pass: {
+                        required: true,
+                        minlength: 8,
+                    }
+                },
+                messages: {
+
+                    name: {
+                        required: "Name must be required",
+                        minlength: "Name enter atleast 3 char",
+                    },
+                    email: {
+                        required: "email must be required",
+                        email: "please enter valid email ",
+                    },
+                    
+                    phone: {
+                        required: "phone no. must be required",
+                        minlength: "phone enter atleast 11 char",
+                    },
+                    
+                    pass: {
+                        required: "Password must be required",
+                        minlength: "Password enter atleast 8 char",
+                    },
+                }
+            })
+        })
+      </script>
+
+</div>
+  
+</body>
+</html>

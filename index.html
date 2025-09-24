@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+     
+    <div class="container">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, corrupti iure mollitia quas dolorum hic cupiditate perferendis enim animi, provident adipisci officiis incidunt nam voluptas. Fugiat iusto cum quisquam repudiandae! <span id="dots"> .....</span></p> 
+    
+    <p id="morepara">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum velit aut amet. Reprehenderit iure consequatur esse, aut veniam eligendi fugiat ipsam quod exercitationem quisquam quo placeat nisi hic sit veritatis.</p>
+
+    <button id="less_btn">Less</button>
+    <button id="more_btn">More</button>
+</div>
+
+    <script src="jquery-3.7.1.min.js"></script>
+
+    <script>
+        $("#morepara").css("display" , "none");
+        $("#less_btn").css("display" , "none");
+        
+        $("#more_btn").click(function(){
+         $("#dots").css("display" , "none")
+         $("#morepara").css("display" , "block");
+         $("#more_btn").css("display" , "none");
+         $("#less_btn").css("display" , "block")
+        })
+
+        $("#less_btn").click(function(){
+         $("#dots").css("display" , "inline")
+         $("#morepara").css("display" , "none");
+         $("#more_btn").css("display" , "block");
+         $("#less_btn").css("display" , "none")
+        })
+    </script>
+
+
+   
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    
+</body>
+</html>
